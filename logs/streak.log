@@ -1217,3 +1217,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-04T18:53:21Z] Streak update #1: test(api): add integration test suite
 [2026-12-04T18:53:21Z] Streak update #2: chore(ci): streamline runner caching policy
 [2026-12-04T18:53:21Z] Streak update #3: test(e2e): add end-to-end smoke test suite
+[2026-12-04T18:53:21Z] Streak update #4: ci: update workflow triggers
