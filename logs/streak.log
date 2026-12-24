@@ -1306,3 +1306,4 @@ Restoring streak 3 for 0 days ago
 [2026-12-24T17:08:55Z] Streak update #1: fix(auth): handle expired token error gracefully
 [2026-12-24T17:08:55Z] Streak update #2: perf: improve rendering performance for large lists
 [2026-12-24T17:08:55Z] Streak update #3: docs: clarify API endpoint parameter descriptions
+[2026-12-24T17:08:55Z] Streak update #4: docs: update setup instructions in README.md
